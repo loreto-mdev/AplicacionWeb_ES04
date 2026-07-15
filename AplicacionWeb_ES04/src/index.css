@@ -1,0 +1,139 @@
+body {
+  background-color: #2a0a3a;
+  color: #f0c75e;
+  font-family: 'Georgia', serif;
+}
+
+.container-app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin: 0;
+}
+
+.card {
+  background-color: #3a1052;
+  border: 2px solid #f0c75e;
+  border-radius: 10px;
+  width: 220px;
+  padding: 12px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  background-color: #ffffff;
+}
+
+.card h4 {
+  color: #f0c75e;
+  margin-bottom: 6px;
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: #e0d4b0;
+  margin-bottom: 6px;
+}
+
+.card button:hover {
+  background-color: #ffd97a;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+}
+
+header img {
+  max-width: 400px;
+  width: 100%;
+  height: auto;
+}
+
+header input[type="text"] {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  margin-right: 8px;
+}
+
+header button {
+  background-color: #f0c75e;
+  color: #2a0a3a;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+  border-top: 1px solid #f0c75e;
+}
+
+footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+footer li {
+  padding: 4px 0;
+}
+
+.detalle-container {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 25px;
+  background-color: #3a1052;
+  border: 2px solid #f0c75e;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+.detalle-titulo {
+  color: #f0c75e;
+  margin-bottom: 20px;
+}
+
+.detalle-imagen-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.detalle-imagen {
+  max-width: 280px;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.detalle-texto {
+  color: #e0d4b0;
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: justify;
+  padding: 0 10px;
+}
